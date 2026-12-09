@@ -5,7 +5,7 @@
 ![Badge](https://img.shields.io/static/v1?label=Versão&message=1.21&color=yellow&style=for-the-badge)
 
 **Uma nova abordagem prática para gerenciar projetos**\
-*Data: 07/10/2025 - Atualizado 16/05/2026*
+*Data: 07/10/2025 - Atualizado 09/12/2026*
 
 ------------------------------------------------------------------------
 
