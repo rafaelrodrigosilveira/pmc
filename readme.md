@@ -64,7 +64,7 @@ Fase de Entrega:
     9.  Entrega Padronizada: Entrega de solução padronizada, mantendo documentação de todas as etapas do projeto
 
 
-![Imagem PNG](https://github.com/rafaelrodrigosilveira/pmc/blob/main/PMC%20moderno.jpeg?raw=true)
+![Imagem PNG](https://github.com/rafaelrodrigosilveira/pmc/blob/main/PMC_fundo_transparente.png?raw=true)
 
 ------------------------------------------------------------------------
 
