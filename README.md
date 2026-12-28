@@ -158,7 +158,7 @@ Convidamos você a **aplicar o Project Management in Cross em seus próprios pro
 -   [PMC - Exemplo Preenchido](pmc-exemplo-preenchido.docx) - o mesmo documento preenchido com um projeto fictício (a revitalização de uma biblioteca comunitária), para ver como cada etapa é preenchida na prática, do início ao fim.
 
 -   Links para vídeos ou artigos explicativos (em desenvolvimento)
--   Glossário da metodologia (em desenvolvimento)
+-   [Glossário da metodologia PMC (PDF)](pmc-glossario.pdf) - os termos usados na metodologia explicados em linguagem simples, em ordem alfabética, com a etapa do PMC em que cada um aparece.
 ------------------------------------------------------------------------
 
 ## 9. Sobre o Autor
