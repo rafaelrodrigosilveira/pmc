@@ -152,10 +152,13 @@ Convidamos você a **aplicar o Project Management in Cross em seus próprios pro
 
 ## 8. Recursos Adicionais
 
--   Templates e formulários prontos\ (em desenvolvimento)
--   Links para vídeos ou artigos explicativos\ (em desenvolvimento)
--   Glossário da metodologia (em desenvolvimento)
+### Comece por aqui
 
+-   [Documento guiado PMC - Nove Etapas](pmc-documento-guiado-nove-etapas.docx) - documento em branco, editável, para baixar e preencher guiando o seu projeto pelas nove etapas do PMC, do problema à entrega padronizada. Serve para qualquer tipo de projeto; campos que não se aplicarem podem ser marcados como N/A.
+-   [PMC - Exemplo Preenchido](pmc-exemplo-preenchido.docx) - o mesmo documento preenchido com um projeto fictício (a revitalização de uma biblioteca comunitária), para ver como cada etapa é preenchida na prática, do início ao fim.
+
+-   Links para vídeos ou artigos explicativos (em desenvolvimento)
+-   Glossário da metodologia (em desenvolvimento)
 ------------------------------------------------------------------------
 
 ## 9. Sobre o Autor
